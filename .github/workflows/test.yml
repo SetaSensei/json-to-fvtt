@@ -1,0 +1,25 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate module.json syntax
+        run: node -e "JSON.parse(require('fs').readFileSync('module/module.json', 'utf8'))"
+
+      - name: Run unit tests
+        run: node --test tests/*.test.mjs

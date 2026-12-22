@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "1.0",
+  "source": "roll20-pdf-2024",
+  "meta": {
+    "name": "Effraie (Aurore) [Korboblanc]",
+    "background": "Haunted One",
+    "species": "Tiefling",
+    "alignment": "Chaotic Neutral",
+    "size": "Medium",
+    "xp": 0
+  },
+  "classes": [
+    {
+      "name": "Sorcerer",
+      "subclass": "Shadow Sorcery",
+      "level": 3,
+      "hitDie": "d6"
+    }
+  ],
+  "abilities": {
+    "str": 8,
+    "dex": 12,
+    "con": 14,
+    "int": 10,
+    "wis": 14,
+    "cha": 17
+  },
+  "vitals": {
+    "hpMax": 20,
+    "hpCurrent": 20,
+    "hpTemp": 0,
+    "ac": 12,
+    "speed": 30,
+    "initiativeBonus": 1,
+    "proficiencyBonus": 2,
+    "passivePerception": 12
+  },
+  "defenses": {
+    "resistances": [],
+    "vulnerabilities": [],
+    "immunities": [],
+    "conditionImmunities": []
+  },
+  "senses": {
+    "darkvision": 120
+  },
+  "proficiencies": {
+    "saves": [
+      "str",
+      "dex",
+      "int",
+      "wis",
+      "cha"
+    ],
+    "skills": {
+      "arc": 1,
+      "ins": 1,
+      "sur": 1,
+      "dec": 1
+    },
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Halfling"
+    ],
+    "tools": [
+      "Dragonchess Set"
+    ],
+    "weapons": [
+      "simple"
+    ],
+    "armor": []
+  },
+  "items": [
+    {
+      "type": "auto",
+      "name": "Torch",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Crowbar",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Torch",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Crowbar",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Traveler's Clothes",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Backpack",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Spear",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Cloak of Protection",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Dagger",
+      "quantity": 1
+    }
+  ],
+  "features": [
+    {
+      "name": "Innate Sorcery",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Spellcasting",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Font of Magic",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Metamagic",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Metamagic - Subtle Spell",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Metamagic - Twinned Spell",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Power of Shadow",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Shadow Spells",
+      "source": "Sorcerer",
+      "category": "class"
+    },
+    {
+      "name": "Chthonic Legacy",
+      "source": "Tiefling",
+      "category": "species"
+    },
+    {
+      "name": "Darkvision",
+      "source": "Tiefling",
+      "category": "species"
+    },
+    {
+      "name": "Fiendish Legacy",
+      "source": "Tiefling",
+      "category": "species"
+    },
+    {
+      "name": "Otherwordly Presence",
+      "source": "Tiefling",
+      "category": "species"
+    }
+  ],
+  "feats": [
+    {
+      "name": "Survivor",
+      "category": "origin"
+    }
+  ],
+  "spells": {
+    "ability": "",
+    "spellSaveDc": null,
+    "spellAttackBonus": null,
+    "slots": {
+      "1": 4
+    },
+    "list": [
+      {
+        "name": "Acid Splash",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Thaumaturgy",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Minor Illusion",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Chill Touch",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Sorcerous Burst",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Message",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Magic Missile",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Disguise Self",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Bane",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Inflict Wounds",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "False Life",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Burning Hands",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Witch Bolt",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Darkness",
+        "level": 2,
+        "prepared": true
+      },
+      {
+        "name": "Misty Step",
+        "level": 2,
+        "prepared": true
+      },
+      {
+        "name": "Pass without Trace",
+        "level": 2,
+        "prepared": true
+      },
+      {
+        "name": "Cloud of Daggers",
+        "level": 2,
+        "prepared": true
+      }
+    ]
+  },
+  "currency": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 42,
+    "pp": 0
+  },
+  "notes": {
+    "backstory": "Haunted One You are haunted by the events of your past. Whether it was a lone terrible incident or an accumulation of painful moments, you bear the unshakable weight of what happened to you. You've tried to bury it and run away from it, to no avail; it can't be slain with a sword or banished via magic. Nevertheless, you persist."
+  }
+}

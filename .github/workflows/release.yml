@@ -1,0 +1,65 @@
+name: Release Foundry Module
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run unit tests
+        run: node --test tests/*.test.mjs
+
+      - name: Stage module and stamp manifest
+        env:
+          TAG_NAME: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          mkdir -p dist/module
+          cp -r module/. dist/module/
+          node -e '
+            const fs = require("fs");
+            const tag = process.env.TAG_NAME;
+            const repo = process.env.REPO;
+            const version = tag.replace(/^v/, "");
+            const manifestPath = "dist/module/module.json";
+            const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+            manifest.version = version;
+            manifest.url = `https://github.com/${repo}`;
+            manifest.manifest = `https://github.com/${repo}/releases/latest/download/module.json`;
+            manifest.download = `https://github.com/${repo}/releases/download/${tag}/module.zip`;
+            const formatted = JSON.stringify(manifest, null, 2) + "\n";
+            fs.writeFileSync(manifestPath, formatted, "utf8");
+            fs.writeFileSync("dist/module.json", formatted, "utf8");
+          '
+
+      - name: Package module.zip (contents of module/ only)
+        run: |
+          cd dist/module
+          zip -r ../module.zip .
+          cd ../..
+          unzip -l dist/module.zip
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG_NAME" \
+            dist/module.json \
+            dist/module.zip \
+            --title "JSON to Foundry $TAG_NAME" \
+            --generate-notes

@@ -1,0 +1,89 @@
+{
+  "JSON2FVTT": {
+    "ModuleTitle": "JSON vers Foundry",
+    "HeaderButton": "Import JSON",
+    "Settings": {
+      "RulesPreference": {
+        "Name": "Version des règles préférée",
+        "Hint": "Priorise les candidats de compendium correspondant à cette édition D&D 5e en cas de doublons.",
+        "Choices": {
+          "2024": "2024 (Moderne / 5.5e)",
+          "2014": "2014 (Classique / 5e)",
+          "any": "Aucune préférence"
+        }
+      },
+      "ExcludedPacks": {
+        "Name": "Compendiums exclus",
+        "Hint": "Identifiants des compendiums exclus de la recherche de candidats (géré via l'interface)."
+      },
+      "PackPriority": {
+        "Name": "Ordre de priorité des compendiums",
+        "Hint": "Liste ordonnée des compendiums prioritaires (géré via l'interface)."
+      }
+    },
+    "Status": {
+      "Matched": "Exact",
+      "Ambiguous": "Ambigu",
+      "Fuzzy": "Approchant",
+      "Covered": "Couvert",
+      "Missing": "Introuvable"
+    },
+    "Import": {
+      "SourceLegend": "Source JSON du personnage",
+      "FileLabel": "Fichier JSON du personnage",
+      "FileHint": "Sélectionnez un fichier JSON de personnage (schemaVersion 1.0).",
+      "ParseError": "Impossible de lire le fichier JSON",
+      "PreviewCounts": "{features} capacités/dons · {spells} sorts · {items} objets",
+      "CompendiumLegend": "Périmètre des compendiums",
+      "PacksLabel": "Compendiums d'objets",
+      "SelectPcPacks": "Packs PJ uniquement",
+      "SelectAllPacks": "Tout sélectionner",
+      "AnalyzeButton": "Analyser et chercher les candidats"
+    },
+    "Workbench": {
+      "WindowTitle": "Reconstruction JSON",
+      "ShowCovered": "Afficher les capacités couvertes",
+      "BackButton": "Retour",
+      "SectionIdentity": "Espèce & Historique",
+      "SectionClasses": "Classes & Sous-classes",
+      "SectionFeatures": "Capacités & Traits",
+      "SectionFeats": "Dons",
+      "SectionSpells": "Sorts",
+      "SectionEquipment": "Équipement",
+      "StatsSection": "Caractéristiques, Compétences, Maîtrises & Monnaie (Aperçu)",
+      "Abilities": "Caractéristiques",
+      "Vitals": "Points de vie & Vitesse",
+      "Saves": "Jets de sauvegarde",
+      "Skills": "Compétences",
+      "Proficiencies": "Langues, Outils & Armes",
+      "Currency": "Monnaie",
+      "IncludeTooltip": "Inclure cet élément dans la reconstruction",
+      "PreviewTooltip": "Aperçu de l'élément du compendium",
+      "SearchTooltip": "Rechercher manuellement dans les compendiums",
+      "OptionStub": "— Créer un élément minimal (Stub) —",
+      "OptionSkip": "— Ignorer —",
+      "CoveredBy": "Octroyé par {source}",
+      "ImportMode": "Mode",
+      "ModeMerge": "Fusionner dans l'acteur",
+      "ModeReplace": "Remplacer les éléments existants",
+      "QueueSummary": "{embed} à importer · {stub} stubs · {skip} ignorés",
+      "ReconstructButton": "Reconstruire le personnage"
+    },
+    "Search": {
+      "Title": "Rechercher dans les compendiums",
+      "Placeholder": "Tapez le nom d'un objet, sort ou trait...",
+      "AllTypes": "Tous les types",
+      "SelectButton": "Choisir",
+      "NoResults": "Aucun résultat trouvé dans les compendiums."
+    },
+    "Notifications": {
+      "Ready": "Module JSON vers Foundry chargé.",
+      "Analyzing": "Analyse des compendiums et recherche des candidats...",
+      "InvalidSchema": "Schéma JSON non supporté. Attendu : schemaVersion 1.0.",
+      "Reconstructing": "Reconstruction de {name} en cours...",
+      "ReconstructDone": "{name} reconstruit : {embed} éléments importés, {stub} stubs créés, {skip} ignorés.",
+      "ReconstructWarnings": "Reconstruction terminée avec {count} avertissement(s). Consultez la console (F12) pour plus de détails.",
+      "ReconstructFailed": "Échec de la reconstruction : {error}"
+    }
+  }
+}

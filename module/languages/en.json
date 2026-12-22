@@ -1,0 +1,89 @@
+{
+  "JSON2FVTT": {
+    "ModuleTitle": "JSON to Foundry",
+    "HeaderButton": "JSON Import",
+    "Settings": {
+      "RulesPreference": {
+        "Name": "Preferred Rules Version",
+        "Hint": "Prioritize compendium candidates matching this D&D 5e rules edition when multiple matches exist.",
+        "Choices": {
+          "2024": "2024 (Modern / 5.5e)",
+          "2014": "2014 (Legacy / 5e)",
+          "any": "No Preference"
+        }
+      },
+      "ExcludedPacks": {
+        "Name": "Excluded Compendiums",
+        "Hint": "Compendium pack IDs excluded from candidate lookup (managed by the importer UI)."
+      },
+      "PackPriority": {
+        "Name": "Compendium Priority Order",
+        "Hint": "Ordered list of preferred compendium pack IDs (managed by the importer UI)."
+      }
+    },
+    "Status": {
+      "Matched": "Exact",
+      "Ambiguous": "Ambiguous",
+      "Fuzzy": "Fuzzy",
+      "Covered": "Covered",
+      "Missing": "Missing"
+    },
+    "Import": {
+      "SourceLegend": "Character JSON Source",
+      "FileLabel": "Character JSON File",
+      "FileHint": "Select a character JSON file (schemaVersion 1.0).",
+      "ParseError": "Could not parse JSON file",
+      "PreviewCounts": "{features} features/feats · {spells} spells · {items} equipment items",
+      "CompendiumLegend": "Compendium Search Scope",
+      "PacksLabel": "Item Compendiums",
+      "SelectPcPacks": "PC Packs Only",
+      "SelectAllPacks": "Select All",
+      "AnalyzeButton": "Analyze & Find Candidates"
+    },
+    "Workbench": {
+      "WindowTitle": "JSON Character Reconstruction",
+      "ShowCovered": "Show covered features",
+      "BackButton": "Back",
+      "SectionIdentity": "Species & Background",
+      "SectionClasses": "Classes & Subclasses",
+      "SectionFeatures": "Features & Traits",
+      "SectionFeats": "Feats",
+      "SectionSpells": "Spells",
+      "SectionEquipment": "Equipment",
+      "StatsSection": "Stats, Skills, Proficiencies & Currency (Preview)",
+      "Abilities": "Abilities",
+      "Vitals": "Vitals",
+      "Saves": "Saving Throws",
+      "Skills": "Skills",
+      "Proficiencies": "Languages, Tools & Weapons",
+      "Currency": "Currency",
+      "IncludeTooltip": "Include this item in reconstruction",
+      "PreviewTooltip": "Preview compendium item",
+      "SearchTooltip": "Search compendiums manually",
+      "OptionStub": "— Create Placeholder Stub —",
+      "OptionSkip": "— Skip —",
+      "CoveredBy": "Granted by {source}",
+      "ImportMode": "Mode",
+      "ModeMerge": "Merge into Actor",
+      "ModeReplace": "Replace existing items",
+      "QueueSummary": "{embed} embed · {stub} stub · {skip} skip",
+      "ReconstructButton": "Reconstruct Character"
+    },
+    "Search": {
+      "Title": "Search Compendiums",
+      "Placeholder": "Type an item, spell, or feature name...",
+      "AllTypes": "All Item Types",
+      "SelectButton": "Select",
+      "NoResults": "No matching compendium entries found."
+    },
+    "Notifications": {
+      "Ready": "JSON to Foundry module loaded.",
+      "Analyzing": "Scanning compendiums and resolving candidates...",
+      "InvalidSchema": "Unsupported JSON schema. Expected schemaVersion 1.0.",
+      "Reconstructing": "Reconstructing {name}...",
+      "ReconstructDone": "Reconstructed {name}: {embed} items embedded, {stub} stubs created, {skip} skipped.",
+      "ReconstructWarnings": "Reconstruction completed with {count} warning(s). Check the console (F12) for details.",
+      "ReconstructFailed": "Reconstruction failed: {error}"
+    }
+  }
+}

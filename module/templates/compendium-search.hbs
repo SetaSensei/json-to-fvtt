@@ -1,0 +1,55 @@
+<section class="j2f-search standard-form">
+  <div class="j2f-search-bar">
+    <input
+      type="search"
+      data-role="search-query"
+      value="{{query}}"
+      placeholder="{{localize 'JSON2FVTT.Search.Placeholder'}}"
+      autofocus
+    >
+    <select data-role="search-type">
+      <option value="" {{#unless selectedType}}selected{{/unless}}>{{localize "JSON2FVTT.Search.AllTypes"}}</option>
+      {{#each typeChoices}}
+        <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="j2f-search-results">
+    {{#if results.length}}
+      {{#each results}}
+        <div class="j2f-search-row">
+          {{#if img}}
+            <img class="j2f-search-icon" src="{{img}}" alt="">
+          {{/if}}
+          <div class="j2f-search-info">
+            <div class="j2f-row-name">{{name}}</div>
+            <div class="j2f-row-sub j2f-muted">
+              {{packLabel}} · {{type}}{{#if rules}} · [{{rules}}]{{/if}}
+            </div>
+          </div>
+          <div class="j2f-row-actions">
+            <button
+              type="button"
+              class="icon"
+              data-action="previewSearchResult"
+              data-uuid="{{uuid}}"
+              title="{{localize 'JSON2FVTT.Workbench.PreviewTooltip'}}"
+            >
+              <i class="fa-solid fa-eye"></i>
+            </button>
+            <button
+              type="button"
+              data-action="pickSearchResult"
+              data-uuid="{{uuid}}"
+            >
+              {{localize "JSON2FVTT.Search.SelectButton"}}
+            </button>
+          </div>
+        </div>
+      {{/each}}
+    {{else}}
+      <p class="j2f-muted j2f-empty">{{localize "JSON2FVTT.Search.NoResults"}}</p>
+    {{/if}}
+  </div>
+</section>

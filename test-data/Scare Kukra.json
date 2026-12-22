@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0",
+  "source": "roll20-pdf-2024",
+  "meta": {
+    "name": "Scare Kukra",
+    "background": "Acolyte",
+    "species": "Elf",
+    "alignment": "Neutral Good",
+    "size": "Medium",
+    "xp": 0
+  },
+  "classes": [
+    {
+      "name": "Bard",
+      "subclass": "",
+      "level": 1,
+      "hitDie": "d8"
+    }
+  ],
+  "abilities": {
+    "str": 8,
+    "dex": 12,
+    "con": 14,
+    "int": 14,
+    "wis": 11,
+    "cha": 16
+  },
+  "vitals": {
+    "hpMax": 10,
+    "hpCurrent": 10,
+    "hpTemp": 0,
+    "ac": 11,
+    "speed": 30,
+    "initiativeBonus": 1,
+    "proficiencyBonus": 2,
+    "passivePerception": 12
+  },
+  "defenses": {
+    "resistances": [],
+    "vulnerabilities": [],
+    "immunities": [],
+    "conditionImmunities": [
+      "sleep"
+    ]
+  },
+  "senses": {
+    "darkvision": 60
+  },
+  "proficiencies": {
+    "saves": [
+      "dex",
+      "cha"
+    ],
+    "skills": {
+      "rel": 1,
+      "ins": 1,
+      "prc": 1,
+      "dec": 1,
+      "prf": 1,
+      "per": 1
+    },
+    "languages": [
+      "Common",
+      "Elvish",
+      "Sylvan"
+    ],
+    "tools": [
+      "Calligrapher's Supplies",
+      "Lute",
+      "Shawm",
+      "Horn"
+    ],
+    "weapons": [
+      "simple"
+    ],
+    "armor": []
+  },
+  "items": [
+    {
+      "type": "auto",
+      "name": "Dagger",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Leather Armor",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Costume",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Bullseye Lantern",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Backpack",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Robe",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Emblem",
+      "quantity": 1
+    }
+  ],
+  "features": [
+    {
+      "name": "Bardic Inspiration",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Spellcasting",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Darkvision",
+      "source": "Elf",
+      "category": "species"
+    },
+    {
+      "name": "Elven Lineage",
+      "source": "Elf",
+      "category": "species"
+    },
+    {
+      "name": "Fey Ancestry",
+      "source": "Elf",
+      "category": "species"
+    },
+    {
+      "name": "High Elf Lineage",
+      "source": "Elf",
+      "category": "species"
+    },
+    {
+      "name": "Keen Senses",
+      "source": "Elf",
+      "category": "species"
+    },
+    {
+      "name": "Trance",
+      "source": "Elf",
+      "category": "species"
+    }
+  ],
+  "feats": [
+    {
+      "name": "Magic Initiate - Cleric",
+      "category": "origin"
+    }
+  ],
+  "spells": {
+    "ability": "cha",
+    "spellSaveDc": 13,
+    "spellAttackBonus": 5,
+    "slots": {
+      "1": 2
+    },
+    "list": [
+      {
+        "name": "Spare the Dying",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Guidance",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Prestidigitation",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Mage Hand",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Vicious Mockery",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Healing Word",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Hideous Laughter",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Bless",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Dissonant Whispers",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Command",
+        "level": 1,
+        "prepared": true
+      }
+    ]
+  },
+  "currency": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 27,
+    "pp": 0
+  },
+  "notes": {
+    "backstory": "Acolyte You devoted yourself to service in a temple, either nestled in a town or secluded in a sacred grove. There you performed rites in honor of a god or pantheon. You served under a priest and studied religion. Thanks to your priest's instruction and your own devotion, you also learned how to channel a modicum of divine power in service to your place of worship and the people who prayed there."
+  }
+}

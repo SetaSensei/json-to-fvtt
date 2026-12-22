@@ -1,0 +1,153 @@
+<section class="j2f-step j2f-workbench">
+  <header class="j2f-summary-bar">
+    <div class="j2f-summary-identity">
+      <strong>{{characterHeader}}</strong>
+      <div class="j2f-summary-pills">
+        <span class="j2f-badge j2f-badge--matched">{{counts.matched}} {{localize "JSON2FVTT.Status.Matched"}}</span>
+        {{#if counts.ambiguous}}
+          <span class="j2f-badge j2f-badge--ambiguous">{{counts.ambiguous}} {{localize "JSON2FVTT.Status.Ambiguous"}}</span>
+        {{/if}}
+        {{#if counts.fuzzy}}
+          <span class="j2f-badge j2f-badge--fuzzy">{{counts.fuzzy}} {{localize "JSON2FVTT.Status.Fuzzy"}}</span>
+        {{/if}}
+        {{#if counts.covered}}
+          <span class="j2f-badge j2f-badge--covered">{{counts.covered}} {{localize "JSON2FVTT.Status.Covered"}}</span>
+        {{/if}}
+        {{#if counts.missing}}
+          <span class="j2f-badge j2f-badge--missing">{{counts.missing}} {{localize "JSON2FVTT.Status.Missing"}}</span>
+        {{/if}}
+      </div>
+    </div>
+
+    <div class="j2f-summary-controls">
+      <label class="j2f-inline-toggle">
+        <input type="checkbox" data-role="toggle-covered" {{#if showCovered}}checked{{/if}}>
+        <span>{{localize "JSON2FVTT.Workbench.ShowCovered"}}</span>
+      </label>
+      <button type="button" data-action="backToImport">
+        <i class="fa-solid fa-arrow-left"></i>
+        {{localize "JSON2FVTT.Workbench.BackButton"}}
+      </button>
+    </div>
+  </header>
+
+  <div class="j2f-sections">
+    {{#each sections}}
+      {{#if rows.length}}
+        <details class="j2f-section" {{#if open}}open{{/if}}>
+          <summary>
+            <span>{{localize titleKey}}</span>
+            <span class="j2f-muted">({{rows.length}})</span>
+          </summary>
+
+          <div class="j2f-row-list">
+            {{#each rows}}
+              <div class="j2f-row {{#unless included}}is-skipped{{/unless}}" data-row-id="{{id}}">
+                <input
+                  type="checkbox"
+                  class="j2f-row-check"
+                  data-role="row-include"
+                  data-row-id="{{id}}"
+                  {{#if included}}checked{{/if}}
+                  title="{{localize 'JSON2FVTT.Workbench.IncludeTooltip'}}"
+                >
+
+                <div class="j2f-row-source">
+                  <div class="j2f-row-name">{{inputName}}</div>
+                  {{#if subtitle}}
+                    <div class="j2f-row-sub j2f-muted">{{subtitle}}</div>
+                  {{/if}}
+                  {{#if coveredNote}}
+                    <div class="j2f-row-sub j2f-muted">{{coveredNote}}</div>
+                  {{/if}}
+                </div>
+
+                <span class="j2f-badge j2f-badge--{{status}}">{{localize statusLabelKey}}</span>
+
+                <select
+                  class="j2f-row-select"
+                  data-role="row-candidate"
+                  data-row-id="{{id}}"
+                >
+                  {{#each options}}
+                    <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+                  {{/each}}
+                </select>
+
+                <div class="j2f-row-actions">
+                  <button
+                    type="button"
+                    class="icon"
+                    data-action="previewItem"
+                    data-row-id="{{id}}"
+                    {{#unless canPreview}}disabled{{/unless}}
+                    title="{{localize 'JSON2FVTT.Workbench.PreviewTooltip'}}"
+                  >
+                    <i class="fa-solid fa-eye"></i>
+                  </button>
+                  <button
+                    type="button"
+                    class="icon"
+                    data-action="searchCompendium"
+                    data-row-id="{{id}}"
+                    title="{{localize 'JSON2FVTT.Workbench.SearchTooltip'}}"
+                  >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </button>
+                </div>
+              </div>
+            {{/each}}
+          </div>
+        </details>
+      {{/if}}
+    {{/each}}
+
+    <details class="j2f-section">
+      <summary>{{localize "JSON2FVTT.Workbench.StatsSection"}}</summary>
+      <div class="j2f-stats-grid">
+        <div>
+          <strong>{{localize "JSON2FVTT.Workbench.Abilities"}}:</strong>
+          <span>{{statsSummary.abilities}}</span>
+        </div>
+        <div>
+          <strong>{{localize "JSON2FVTT.Workbench.Vitals"}}:</strong>
+          <span>{{statsSummary.vitals}}</span>
+        </div>
+        <div>
+          <strong>{{localize "JSON2FVTT.Workbench.Saves"}}:</strong>
+          <span>{{statsSummary.saves}}</span>
+        </div>
+        <div>
+          <strong>{{localize "JSON2FVTT.Workbench.Skills"}}:</strong>
+          <span>{{statsSummary.skills}}</span>
+        </div>
+        <div>
+          <strong>{{localize "JSON2FVTT.Workbench.Proficiencies"}}:</strong>
+          <span>{{statsSummary.proficiencies}}</span>
+        </div>
+        <div>
+          <strong>{{localize "JSON2FVTT.Workbench.Currency"}}:</strong>
+          <span>{{statsSummary.currency}}</span>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <footer class="form-footer j2f-footer j2f-workbench-footer">
+    <div class="j2f-footer-left">
+      <label for="j2f-import-mode">{{localize "JSON2FVTT.Workbench.ImportMode"}}</label>
+      <select id="j2f-import-mode" data-role="import-mode">
+        <option value="merge" {{#if isMergeMode}}selected{{/if}}>{{localize "JSON2FVTT.Workbench.ModeMerge"}}</option>
+        <option value="replace" {{#if isReplaceMode}}selected{{/if}}>{{localize "JSON2FVTT.Workbench.ModeReplace"}}</option>
+      </select>
+      <span class="j2f-muted">
+        {{localize "JSON2FVTT.Workbench.QueueSummary" embed=counts.toEmbed stub=counts.toStub skip=counts.toSkip}}
+      </span>
+    </div>
+
+    <button type="button" class="bright" data-action="reconstruct">
+      <i class="fa-solid fa-hammer"></i>
+      {{localize "JSON2FVTT.Workbench.ReconstructButton"}}
+    </button>
+  </footer>
+</section>

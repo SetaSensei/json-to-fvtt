@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.0",
+  "source": "roll20-pdf-2024",
+  "meta": {
+    "name": "Hallina Goldflower",
+    "background": "Criminal",
+    "species": "Orc",
+    "alignment": "Chaotic Good",
+    "size": "Medium",
+    "xp": 0
+  },
+  "classes": [
+    {
+      "name": "Bard",
+      "subclass": "College of Dance",
+      "level": 3,
+      "hitDie": "d8"
+    }
+  ],
+  "abilities": {
+    "str": 8,
+    "dex": 14,
+    "con": 14,
+    "int": 10,
+    "wis": 10,
+    "cha": 17
+  },
+  "vitals": {
+    "hpMax": 24,
+    "hpCurrent": 24,
+    "hpTemp": 0,
+    "ac": 15,
+    "speed": 30,
+    "initiativeBonus": 4,
+    "proficiencyBonus": 2,
+    "passivePerception": 11
+  },
+  "defenses": {
+    "resistances": [],
+    "vulnerabilities": [],
+    "immunities": [],
+    "conditionImmunities": []
+  },
+  "senses": {
+    "darkvision": 120
+  },
+  "proficiencies": {
+    "saves": [
+      "dex",
+      "cha"
+    ],
+    "skills": {
+      "slt": 1,
+      "ste": 1,
+      "itm": 1,
+      "prf": 2,
+      "per": 2
+    },
+    "languages": [
+      "Common",
+      "Common Sign Language",
+      "Orc"
+    ],
+    "tools": [
+      "Thieves' Tools",
+      "Drum",
+      "Lyre",
+      "Lute"
+    ],
+    "weapons": [
+      "rapier",
+      "simple"
+    ],
+    "armor": []
+  },
+  "items": [
+    {
+      "type": "auto",
+      "name": "Dagger",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Leather Armor",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Backpack",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Bullseye Lantern",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Costume",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Rapier",
+      "quantity": 1
+    },
+    {
+      "type": "auto",
+      "name": "Immovable Rod",
+      "quantity": 1
+    }
+  ],
+  "features": [
+    {
+      "name": "Bardic Inspiration",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Spellcasting",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Expertise",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Jack of All Trades",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Dazzling Footwork",
+      "source": "Bard",
+      "category": "class"
+    },
+    {
+      "name": "Adrenaline Rush",
+      "source": "Orc",
+      "category": "species"
+    },
+    {
+      "name": "Darkvision",
+      "source": "Orc",
+      "category": "species"
+    },
+    {
+      "name": "Relentless Endurance",
+      "source": "Orc",
+      "category": "species"
+    }
+  ],
+  "feats": [
+    {
+      "name": "Alert",
+      "category": "origin"
+    }
+  ],
+  "spells": {
+    "ability": "",
+    "spellSaveDc": null,
+    "spellAttackBonus": null,
+    "slots": {
+      "1": 4
+    },
+    "list": [
+      {
+        "name": "Vicious Mockery",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "True Strike",
+        "level": 0,
+        "prepared": true
+      },
+      {
+        "name": "Healing Word",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Dissonant Whispers",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Charm Person",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Bane",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Command",
+        "level": 1,
+        "prepared": true
+      },
+      {
+        "name": "Cloud of Daggers",
+        "level": 2,
+        "prepared": true
+      }
+    ]
+  },
+  "currency": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 69,
+    "pp": 0
+  },
+  "notes": {
+    "backstory": "Criminal You eked out a living in dark alleyways, cutting purses or burgling shops. Perhaps you were part of a small gang of like-minded wrongdoers who looked out for each other. Or maybe you were a lone wolf, fending for yourself against the local thieves' guild and more fearsome lawbreakers."
+  }
+}

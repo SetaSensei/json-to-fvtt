@@ -1,0 +1,94 @@
+<section class="j2f-step j2f-import-step standard-form">
+  <fieldset>
+    <legend>{{localize "JSON2FVTT.Import.SourceLegend"}}</legend>
+
+    <div class="form-group">
+      <label for="j2f-json-file">{{localize "JSON2FVTT.Import.FileLabel"}}</label>
+      <div class="form-fields">
+        <input
+          id="j2f-json-file"
+          type="file"
+          accept=".json,application/json"
+          data-role="json-file-input"
+        >
+      </div>
+      <p class="hint">{{localize "JSON2FVTT.Import.FileHint"}}</p>
+    </div>
+
+    {{#if fileError}}
+      <div class="notification error j2f-inline-alert">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <span>{{fileError}}</span>
+      </div>
+    {{/if}}
+
+    {{#if preview}}
+      <div class="j2f-preview-card">
+        <div class="j2f-preview-title">
+          <strong>{{preview.name}}</strong>
+          <span class="j2f-muted">{{preview.summaryLine}}</span>
+        </div>
+        <div class="j2f-preview-meta">
+          <span>{{localize "JSON2FVTT.Import.PreviewCounts" features=preview.featureCount spells=preview.spellCount items=preview.itemCount}}</span>
+        </div>
+        {{#if preview.warnings.length}}
+          <ul class="j2f-warnings">
+            {{#each preview.warnings}}
+              <li><i class="fa-solid fa-circle-info"></i> {{this}}</li>
+            {{/each}}
+          </ul>
+        {{/if}}
+      </div>
+    {{/if}}
+  </fieldset>
+
+  <fieldset>
+    <legend>{{localize "JSON2FVTT.Import.CompendiumLegend"}}</legend>
+
+    <div class="form-group">
+      <label for="j2f-rules-pref">{{localize "JSON2FVTT.Settings.RulesPreference.Name"}}</label>
+      <div class="form-fields">
+        <select id="j2f-rules-pref" data-role="rules-preference">
+          {{#each rulesChoices}}
+            <option value="{{value}}" {{#if selected}}selected{{/if}}>{{localize label}}</option>
+          {{/each}}
+        </select>
+      </div>
+    </div>
+
+    <div class="j2f-pack-toolbar">
+      <span>{{localize "JSON2FVTT.Import.PacksLabel"}} ({{selectedPackCount}}/{{packs.length}})</span>
+      <div class="j2f-pack-actions">
+        <button type="button" data-action="selectPcPacks">{{localize "JSON2FVTT.Import.SelectPcPacks"}}</button>
+        <button type="button" data-action="selectAllPacks">{{localize "JSON2FVTT.Import.SelectAllPacks"}}</button>
+      </div>
+    </div>
+
+    <div class="j2f-pack-list">
+      {{#each packs}}
+        <label class="j2f-pack-row">
+          <input
+            type="checkbox"
+            data-role="pack-toggle"
+            data-pack-id="{{id}}"
+            {{#if checked}}checked{{/if}}
+          >
+          <span class="j2f-pack-label">{{label}}</span>
+          <span class="j2f-muted j2f-pack-id">{{id}}</span>
+        </label>
+      {{/each}}
+    </div>
+  </fieldset>
+
+  <footer class="form-footer j2f-footer">
+    <button
+      type="button"
+      class="bright"
+      data-action="analyze"
+      {{#unless canAnalyze}}disabled{{/unless}}
+    >
+      <i class="fa-solid fa-magnifying-glass-chart"></i>
+      {{localize "JSON2FVTT.Import.AnalyzeButton"}}
+    </button>
+  </footer>
+</section>
